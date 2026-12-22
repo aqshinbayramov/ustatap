@@ -1,0 +1,23 @@
+{
+  "name": "ustatap-backend",
+  "version": "1.0.0",
+  "description": "UstaTAP Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "admin:bootstrap": "node src/scripts/bootstrapSuperAdmin.js",
+    "admin:recover": "node src/scripts/recoverSuperAdmin.js"
+  },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.16",
+    "pg": "^8.11.5"
+  }
+}
